@@ -1,0 +1,296 @@
+/* Responsive Styles for Mentor Landing Page */
+
+/* Tablet (max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+
+    /* General Container Padding */
+    .max-w-7xl,
+    .max-w-6xl,
+    .max-w-5xl {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* Hero Section */
+    #hero h1 {
+        font-size: 2.5rem !important;
+    }
+
+    #hero h1 div {
+        font-size: 40px !important;
+        line-height: 1.2 !important;
+    }
+
+    #hero p {
+        font-size: 1.1rem !important;
+    }
+
+    /* Opportunities */
+    #opportunities .max-w-7xl {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    #opportunities img {
+        width: 100% !important;
+        max-width: 480px !important;
+        height: auto !important;
+        object-fit: cover;
+    }
+
+    #opportunities h3 {
+        font-size: 1.5rem !important;
+    }
+
+    /* Testimonials Tablet Fix */
+    #testimonials .relative.w-full.flex {
+        min-height: 450px !important;
+    }
+
+    #testimonials div.opacity-100 {
+        width: 80% !important;
+        /* Slightly wider to fit content */
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+    }
+
+    #testimonials div.opacity-100 p {
+        width: 100% !important;
+        max-width: 100% !important;
+        white-space: normal !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    #testimonials div.opacity-60 {
+        opacity: 0.3 !important;
+        /* Fade out side cards more */
+        transform: scale(0.8) translateX(-50%) !important;
+        /* Scale down more */
+    }
+
+    /* Footer Tablet Fixes */
+    #footer .ml-16 {
+        margin-left: 0 !important;
+    }
+
+    #footer .w-\[1380px\] {
+        width: 100% !important;
+    }
+
+    #footer .grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        /* 2 columns for tablet */
+        gap: 40px !important;
+    }
+
+    #footer .max-w-8xl {
+        padding-left: 40px !important;
+        /* Add some padding */
+        padding-right: 40px !important;
+    }
+}
+
+/* ipad air */
+@media screen and (max-width: 820px) {
+
+    /* How It Works */
+    #how-it-works .flex-col {
+        gap: 20px !important;
+        align-items: center !important;
+        /* Ensure centering */
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media screen and (max-width: 768px) {
+
+    /* Hero Section */
+    #hero {
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+    }
+
+    #hero h1 div {
+        font-size: 28px !important;
+        line-height: 1.2 !important;
+        white-space: normal !important;
+    }
+
+    #hero .flex-wrap {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #hero button {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Stats Section */
+    #stats .grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    /* Why Mentor Section */
+    #why-mentor .grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* How It Works */
+    #how-it-works .flex-col {
+        gap: 40px !important;
+        align-items: center !important;
+        /* Ensure centering */
+    }
+
+    #how-it-works .absolute {
+        display: none !important;
+        /* Hide arrows on mobile */
+    }
+
+    #how-it-works p {
+        text-align: center !important;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    /* Opportunities */
+    #opportunities .flex-col {
+        flex-direction: column !important;
+    }
+
+    #opportunities .lg\:flex-row-reverse {
+        flex-direction: column !important;
+    }
+
+    #opportunities img {
+        width: 100% !important;
+        height: auto !important;
+        max-height: 250px;
+        object-fit: cover;
+    }
+
+    #opportunities h3 {
+        font-size: 1.5rem !important;
+    }
+
+    #opportunities .max-w-7xl {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    /* Testimonials */
+    #testimonials section {
+        overflow: hidden;
+    }
+
+    #testimonials .relative.w-full.flex {
+        min-height: 500px !important;
+    }
+
+    /* Hide non-active cards completely on mobile */
+    #testimonials div.opacity-60,
+    #testimonials div.opacity-0 {
+        display: none !important;
+    }
+
+    #testimonials div.opacity-100 {
+        width: 95% !important;
+        /* Full width */
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        opacity: 1 !important;
+        z-index: 50 !important;
+    }
+
+    #testimonials div.opacity-100 .bg-white {
+        padding: 20px !important;
+        width: 100% !important;
+    }
+
+    #testimonials div.opacity-100 p {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        font-size: 15px !important;
+        word-wrap: break-word !important;
+        white-space: normal !important;
+        /* Override w-96 (24rem) */
+        min-width: 0 !important;
+        flex-basis: auto !important;
+    }
+
+    /* Trending Live Events */
+    #trending-events .flex-wrap {
+        justify-content: center;
+    }
+
+    #trending-events .w-\[320px\] {
+        width: 100% !important;
+        max-width: 350px;
+    }
+
+    /* Popular Mentors */
+    #popular-mentors .flex-wrap {
+        justify-content: center;
+    }
+
+    #popular-mentors .w-\[350px\] {
+        width: 100% !important;
+        max-width: 350px;
+    }
+
+    /* FAQ */
+    #faq h2 {
+        font-size: 2rem !important;
+    }
+
+    /* Footer Mobile Fixes */
+    #footer .ml-16 {
+        margin-left: 0 !important;
+    }
+
+    #footer .w-\[1380px\] {
+        width: 100% !important;
+    }
+
+    #footer .grid-cols-1 {
+        grid-template-columns: 1fr !important;
+        gap: 40px !important;
+    }
+
+    #footer .max-w-8xl {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media screen and (max-width: 480px) {
+    #stats .grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    #hero h1 div {
+        font-size: 24px !important;
+    }
+}
+
+/* Extra Small Devices (max-width: 375px) - iPhone SE and similar */
+@media screen and (max-width: 375px) {
+    #hero h1 div {
+        font-size: 22px !important;
+    }
+
+    #opportunities h3 {
+        font-size: 1.25rem !important;
+    }
+
+    #opportunities .max-w-7xl {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
